@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Elementos HTML - HTML Puro</title>
+</head>
+<body>
+    <header>
+        <h1>Guia Completo de Elementos HTML</h1>
+        <p>Este site demonstra e explica os principais elementos HTML de forma prática.</p>
+        <hr>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Elementos de Cabeçalho (Headings)</h2>
+            <p>Os elementos &lt;h1&gt; a &lt;h6&gt; representam seis níveis de títulos de seção.</p>
+            
+            <h1>Este é um título &lt;h1&gt; (mais importante)</h1>
+            <h2>Este é um título &lt;h2&gt;</h2>
+            <h3>Este é um título &lt;h3&gt;</h3>
+            <h4>Este é um título &lt;h4&gt;</h4>
+            <h5>Este é um título &lt;h5&gt;</h5>
+            <h6>Este é um título &lt;h6&gt; (menos importante)</h6>
+            
+            <p><strong>Dica:</strong> Use apenas um &lt;h1&gt; por página para melhor SEO.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;p&gt; (Parágrafo)</h2>
+            <p>O elemento &lt;p&gt; representa um parágrafo de texto.</p>
+            
+            <p>Este é um parágrafo normal usando a tag &lt;p&gt;. Ele contém texto que forma um bloco lógico de conteúdo. Os parágrafos são elementos de bloco que normalmente têm margens acima e abaixo.</p>
+            
+            <p>Este é outro parágrafo separado do anterior. Observe que há um espaço entre eles, o que é o comportamento padrão dos navegadores para elementos &lt;p&gt;.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;mark&gt; (Destacar texto)</h2>
+            <p>O elemento &lt;mark&gt; representa texto destacado para fins de referência, devido à sua relevância em um contexto particular.</p>
+            
+            <p>No seguinte texto, algumas palavras estão <mark>destacadas com a tag &lt;mark&gt;</mark> para chamar a atenção do leitor. É como usar um <mark>marcador de texto</mark> em um livro físico.</p>
+            
+            <p>Exemplo de uso: "A reunião está marcada para <mark>segunda-feira às 14h</mark> no <mark>auditório principal</mark>."</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;small&gt; (Texto pequeno)</h2>
+            <p>O elemento &lt;small&gt; representa letras miúdas e comentários laterais, como copyright e texto legal, independente da apresentação.</p>
+            
+            <p>Este é um texto normal com uma parte <small>em tamanho menor usando &lt;small&gt;</small> dentro dele.</p>
+            
+            <p><small>© 2026 Todos os direitos reservados. Este é um exemplo de texto de copyright normalmente formatado com &lt;small&gt;.</small></p>
+            
+            <p>Preço: R$ 250,00 <small>(impostos incluídos)</small></p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;i&gt; (Texto em itálico)</h2>
+            <p>O elemento &lt;i&gt; representa uma parte do texto que é destacada do restante por algum motivo, como termos técnicos, expressões estrangeiras, pensamentos de personagens, etc.</p>
+            
+            <p>O termo <i>HTML</i> significa HyperText Markup Language.</p>
+            
+            <p>Ele disse: <i>"Estarei lá às 15h pontualmente"</i> antes de desligar o telefone.</p>
+            
+            <p>A palavra <i>pizza</i> é de origem italiana.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;u&gt; (Texto sublinhado)</h2>
+            <p>O elemento &lt;u&gt; representa texto que deve ser estilisticamente diferente do texto normal, como palavras com erros ortográficos ou nomes próprios em chinês.</p>
+            
+            <p>Esta palavra está <u>sublinhada</u> usando a tag &lt;u&gt;.</p>
+            
+            <p>Ele sempre erra a grafia da palavra <u>necessário</u> (ele escreve "nescessário").</p>
+            
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;strong&gt; (Texto forte/importante)</h2>
+            <p>O elemento &lt;strong&gt; indica que seu conteúdo tem forte importância, seriedade ou urgência.</p>
+            
+            <p><strong>Atenção:</strong> Esta área é restrita a funcionários autorizados.</p>
+            
+            <p>Não se esqueça: <strong>desligue todos os equipamentos antes de sair</strong>.</p>
+            
+            <p>O resultado do exame foi <strong>positivo</strong>.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elementos &lt;ol&gt;, &lt;ul&gt; e &lt;li&gt; (Listas)</h2>
+            <p>&lt;ol&gt; cria uma lista ordenada (numerada), &lt;ul&gt; cria uma lista não ordenada (com marcadores) e &lt;li&gt; define cada item da lista.</p>
+            
+            <h3>Lista Ordenada (&lt;ol&gt;):</h3>
+            <ol>
+                <li>Primeiro item da lista ordenada</li>
+                <li>Segundo item da lista ordenada</li>
+                <li>Terceiro item da lista ordenada</li>
+            </ol>
+            
+            <h3>Lista Não Ordenada (&lt;ul&gt;):</h3>
+            <ul>
+                <li>Item da lista não ordenada</li>
+                <li>Outro item da lista não ordenada</li>
+                <li>Mais um item da lista não ordenada</li>
+            </ul>
+            
+            <h3>Lista Aninhada:</h3>
+            <ul>
+                <li>Primeiro item
+                    <ul>
+                        <li>Subitem 1</li>
+                        <li>Subitem 2</li>
+                    </ul>
+                </li>
+                <li>Segundo item</li>
+            </ul>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;a&gt; (Link/Âncora)</h2>
+            <p>O elemento &lt;a&gt; (ou elemento âncora) cria um hiperlink para outras páginas da web, arquivos, endereços de e-mail, locais na mesma página ou qualquer coisa que uma URL possa endereçar.</p>
+            
+            <p>Visite o <a href="https://www.google.com">Google</a> para fazer uma pesquisa.</p>
+            
+            <p>Acesse a <a href="#topo">página inicial</a> (link interno para o topo da página).</p>
+            
+            <p>Envie um e-mail para <a href="mailto:exemplo@dominio.com">exemplo@dominio.com</a>.</p>
+            
+            <p>Link que abre em nova aba: <a href="https://developer.mozilla.org" target="_blank">Documentação MDN</a></p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;hr&gt; (Linha horizontal)</h2>
+            <p>O elemento &lt;hr&gt; representa uma quebra temática entre elementos de nível de parágrafo, como uma mudança de cena em uma história, ou uma mudança de tema em uma seção.</p>
+            
+            <p>Texto antes da linha horizontal.</p>
+            <hr>
+            <p>Texto depois da linha horizontal. A linha acima foi criada com a tag &lt;hr&gt;.</p>
+            
+            <p>Outro exemplo:</p>
+            <p>Fim de uma seção do conteúdo.</p>
+            <hr>
+            <p>Início de uma nova seção do conteúdo.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;sub&gt; (Subscrito)</h2>
+            <p>O elemento &lt;sub&gt; especifica texto em linha subscrito. Texto subscrito aparece meio caractere abaixo da linha normal e, às vezes, é renderizado em uma fonte menor.</p>
+            
+            <p>A fórmula da água é H<sub>2</sub>O.</p>
+            
+            <p>O número atômico do carbono é 6, representado como C<sub>6</sub>.</p>
+            
+            <p>Data de nascimento: 10<sub>th</sub> de maio de 1990.</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;sup&gt; (Sobrescrito)</h2>
+            <p>O elemento &lt;sup&gt; especifica texto em linha sobrescrito. Texto sobrescrito aparece meio caractere acima da linha normal e, às vezes, é renderizado em uma fonte menor.</p>
+            
+            <p>O teorema de Pitágoras: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>.</p>
+            
+            <p>Minha casa fica na 3<sup>a</sup> Avenida.</p>
+            
+            <p>Notação científica: 6.02 × 10<sup>23</sup> (número de Avogadro).</p>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Elemento &lt;blockquote&gt; (Citação em bloco)</h2>
+            <p>O elemento &lt;blockquote&gt; indica que o texto incluído é uma citação estendida. Normalmente, isso é processado visualmente pelo recuo.</p>
+            
+            <p>Como Steve Jobs uma vez disse:</p>
+            <blockquote>
+                "Seu trabalho vai preencher uma grande parte da sua vida, e a única maneira de ficar realmente satisfeito é fazer o que você acredita ser um ótimo trabalho. E a única maneira de fazer um ótimo trabalho é amar o que você faz."
+            </blockquote>
+            
+            <p>Outro exemplo de citação:</p>
+            <blockquote>
+                "A simplicidade é o último grau de sofisticação."<br>
+                - Leonardo da Vinci
+            </blockquote>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Exemplo Combinado</h2>
+            <p>Abaixo está um exemplo que combina vários elementos HTML:</p>
+            
+            <blockquote>
+                <h3>Receita de Bolo Simples</h3>
+                <p><strong>Ingredientes:</strong></p>
+                <ul>
+                    <li>2 xícaras de <mark>farinha de trigo</mark></li>
+                    <li>1 xícara de <mark>açúcar</mark></li>
+                    <li>3 <sub>ovos</sub></li>
+                    <li>1 colher de sopa de <i>fermento em pó</i></li>
+                </ul>
+                
+                <p><strong>Modo de Preparo:</strong></p>
+                <ol>
+                    <li>Preaqueça o forno a 180<sup>o</sup>C</li>
+                    <li>Misture todos os ingredientes</li>
+                    <li>Coloque em forma untada</li>
+                    <li>Asse por 30-40 minutos</li>
+                </ol>
+                
+                <p><small>Fonte: Livro "Receitas Caseiras", 2020</small></p>
+            </blockquote>
+            <hr>
+        </section>
+        
+        <section>
+            <h2>Resumo dos Elementos</h2>
+            <ul>
+                <li><strong>&lt;h1&gt; a &lt;h6&gt;:</strong> Títulos e subtítulos</li>
+                <li><strong>&lt;p&gt;:</strong> Parágrafos de texto</li>
+                <li><strong>&lt;mark&gt;:</strong> Texto destacado</li>
+                <li><strong>&lt;small&gt;:</strong> Texto em tamanho menor</li>
+                <li><strong>&lt;i&gt;:</strong> Texto em itálico</li>
+                <li><strong>&lt;u&gt;:</strong> Texto sublinhado</li>
+                <li><strong>&lt;strong&gt;:</strong> Texto com forte importância</li>
+                <li><strong>&lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;:</strong> Listas ordenadas e não ordenadas</li>
+                <li><strong>&lt;a&gt;:</strong> Links e âncoras</li>
+                <li><strong>&lt;hr&gt;:</strong> Linha horizontal</li>
+                <li><strong>&lt;sub&gt;:</strong> Texto subscrito</li>
+                <li><strong>&lt;sup&gt;:</strong> Texto sobrescrito</li>
+                <li><strong>&lt;blockquote&gt;:</strong> Citações em bloco</li>
+            </ul>
+            <hr>
+        </section>
+    </main>
+    
+    <footer>
+        <p><strong>Guia de Elementos HTML</strong> - Exemplos práticos</p>
+        <p><small>Criado com HTML puro - Sem CSS ou JavaScript</small></p>
+        <p>Voltar ao <a href="#top">topo da página</a></p>
+    </footer>
+</body>
+</html>
